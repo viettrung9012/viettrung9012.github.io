@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Workspace — Next-Gen AI Powered Collaboration</title>
+    
+    <!-- Google Tag Manager Snippet -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-55NJDGQQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      // Helper function to track & log custom dataLayer events
+      function trackEvent(eventName, eventParams = {}) {
+        const payload = {
+          event: eventName,
+          timestamp: new Date().toISOString(),
+          ...eventParams
+        };
+        window.dataLayer.push(payload);
+        
+        // Notify visualizer console
+        if (window.logToConsole) {
+          window.logToConsole(payload);
+        }
+      }
+
+      // Initial pageview tracking
+      trackEvent('page_view', {
+        page_title: 'Nova Workspace Landing Page',
+        page_location: window.location.href,
+        gtm_container: 'GTM-55NJDGQQ'
+      });
+    </script>
+    <!-- End Google Tag Manager Snippet -->
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#eef2ff',
+                100: '#e0e7ff',
+                500: '#6366f1',
+                600: '#4f46e5',
+                700: '#4338ca',
+                900: '#312e81',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .gradient-border {
+        position: relative;
+        border-radius: 1rem;
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(168, 85, 247, 0.3));
+        padding: 1px;
+      }
+      .glass-card {
+        background: rgba(15, 23, 42, 0.75);
+        backdrop-filter: blur(12px);
+      }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white min-h-screen flex flex-col justify-between">
+
+  <!-- Header / Navigation -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" onclick="trackEvent('nav_click', { destination: 'home_logo' })" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <i class="fa-solid font-bold fa-bolt text-white text-lg"></i>
+        </div>
+        <span class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-200 to-slate-400">Nova Workspace</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#features" onclick="trackEvent('nav_click', { destination: 'features' })" class="hover:text-white transition-colors">Features</a>
+        <a href="#demo" onclick="trackEvent('nav_click', { destination: 'demo' })" class="hover:text-white transition-colors">Interactive Demo</a>
+        <a href="#pricing" onclick="trackEvent('nav_click', { destination: 'pricing' })" class="hover:text-white transition-colors">Pricing</a>
+        <a href="#gtm-info" onclick="trackEvent('nav_click', { destination: 'gtm_info' })" class="hover:text-indigo-400 transition-colors flex items-center gap-1.5 text-indigo-300">
+          <i class="fa-solid fa-code text-xs"></i> GTM Console
+        </a>
+      </nav>
+
+      <!-- CTA Action -->
+      <div class="flex items-center gap-4">
+        <button 
+          onclick="trackEvent('cta_click', { location: 'header', button_text: 'Sign In' })"
+          class="hidden sm:block text-sm font-semibold text-slate-300 hover:text-white px-4 py-2 transition-colors"
+        >
+          Sign In
+        </button>
+        <button 
+          onclick="trackEvent('cta_click', { location: 'header', button_text: 'Get Started Free' })"
+          class="text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 px-5 py-2.5 rounded-lg shadow-lg shadow-indigo-600/30 transition-all hover:scale-105 active:scale-95"
+        >
+          Get Started Free
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative pt-20 pb-28 overflow-hidden">
+      <!-- Background Ambient Glow -->
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-indigo-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+      <div class="absolute top-1/3 left-1/3 w-[400px] h-[300px] bg-purple-600/15 rounded-full blur-[100px] pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-950/80 border border-indigo-800/50 text-indigo-300 text-xs font-semibold mb-8 animate-fade-in">
+          <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-ping"></span>
+          <span>Nova v3.0 is live</span>
+          <span class="text-slate-500">•</span>
+          <a href="#features" onclick="trackEvent('banner_click', { title: 'See Whats New' })" class="text-indigo-400 hover:underline flex items-center gap-1">
+            See what's new <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-5xl mx-auto leading-[1.15]">
+          Architect Your Team's Flow with <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-purple-300 to-pink-400">Intelligent Workspaces</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="mt-6 text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto font-normal">
+          Unify docs, task boards, automated workflows, and real-time AI context into one seamless platform designed for high-velocity teams.
+        </p>
+
+        <!-- CTAs -->
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <button 
+            onclick="trackEvent('cta_click', { location: 'hero', button_text: 'Start Free Trial', plan_tier: 'trial' })"
+            class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-indigo-600 to-indigo-500 hover:from-indigo-500 hover:to-indigo-400 text-white font-semibold rounded-xl shadow-xl shadow-indigo-600/25 transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2"
+          >
+            <span>Start Free 14-Day Trial</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <button 
+            onclick="trackEvent('cta_click', { location: 'hero', button_text: 'Book Demo' })"
+            class="w-full sm:w-auto px-8 py-4 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 font-semibold rounded-xl transition-all flex items-center justify-center gap-2"
+          >
+            <i class="fa-solid fa-circle-play text-indigo-400"></i>
+            <span>Watch 2-Min Demo</span>
+          </button>
+        </div>
+
+        <!-- Social Proof Stats -->
+        <div class="mt-16 pt-8 border-t border-slate-800/60 grid grid-cols-2 md:grid-cols-4 gap-6 text-center max-w-4xl mx-auto">
+          <div>
+            <p class="text-3xl font-extrabold text-white">99.99%</p>
+            <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">Uptime SLA</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-white">10x</p>
+            <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">Faster Execution</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-white">50k+</p>
+            <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">Active Teams</p>
+          </div>
+          <div>
+            <p class="text-3xl font-extrabold text-white">4.9/5</p>
+            <p class="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">User Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workspace Preview Showcase -->
+    <section id="demo" class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="gradient-border p-1 shadow-2xl shadow-indigo-950/50">
+        <div class="bg-slate-900 rounded-[15px] overflow-hidden border border-slate-800">
+          <!-- Window Header bar -->
+          <div class="bg-slate-950 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
+              <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+              <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+              <span class="ml-4 text-xs font-mono text-slate-400">Nova Workspace — Interactive Preview</span>
+            </div>
+            <!-- Tab switches that send GTM events -->
+            <div class="flex bg-slate-900 p-1 rounded-lg border border-slate-800 text-xs font-medium" id="tab-container">
+              <button onclick="switchTab('kanban')" id="tab-kanban" class="px-3 py-1.5 rounded-md bg-indigo-600 text-white transition-all">Kanban Flow</button>
+              <button onclick="switchTab('ai')" id="tab-ai" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">AI Assistant</button>
+              <button onclick="switchTab('analytics')" id="tab-analytics" class="px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all">Analytics</button>
+            </div>
+          </div>
+
+          <!-- Preview Content Display -->
+          <div class="p-6 sm:p-8 min-h-[360px] flex items-center justify-center bg-slate-950/50">
+            <!-- Kanban View -->
+            <div id="view-kanban" class="w-full grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800/80">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">To Do</span>
+                  <span class="text-xs bg-slate-800 text-slate-300 px-2 py-0.5 rounded-full">3</span>
+                </div>
+                <div class="space-y-3">
+                  <div onclick="trackEvent('demo_interaction', { action: 'click_card', card_title: 'API Integration' })" class="p-3 bg-slate-800/60 rounded-lg border border-slate-700/50 cursor-pointer hover:border-indigo-500 transition-colors">
+                    <p class="text-sm font-semibold text-slate-200">Integrate Google Tag Manager</p>
+                    <span class="text-[10px] bg-indigo-950 text-indigo-300 px-2 py-0.5 rounded border border-indigo-800/50 mt-2 inline-block">Analytics</span>
+                  </div>
+                  <div onclick="trackEvent('demo_interaction', { action: 'click_card', card_title: 'Redesign Landing Page' })" class="p-3 bg-slate-800/60 rounded-lg border border-slate-700/50 cursor-pointer hover:border-indigo-500 transition-colors">
+                    <p class="text-sm font-semibold text-slate-200">Redesign Landing Page UI</p>
+                    <span class="text-[10px] bg-purple-950 text-purple-300 px-2 py-0.5 rounded border border-purple-800/50 mt-2 inline-block">Design</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800/80">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">In Progress</span>
+                  <span class="text-xs bg-indigo-950 text-indigo-300 px-2 py-0.5 rounded-full">1</span>
+                </div>
+                <div class="space-y-3">
+                  <div onclick="trackEvent('demo_interaction', { action: 'click_card', card_title: 'DataLayer Events Visualizer' })" class="p-3 bg-slate-800/80 rounded-lg border border-indigo-500/50 shadow-md">
+                    <p class="text-sm font-semibold text-white">DataLayer Real-Time Logging</p>
+                    <span class="text-[10px] bg-emerald-950 text-emerald-300 px-2 py-0.5 rounded border border-emerald-800/50 mt-2 inline-block">GTM Active</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-slate-900/80 p-4 rounded-xl border border-slate-800/80">
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Completed</span>
+                  <span class="text-xs bg-emerald-950 text-emerald-300 px-2 py-0.5 rounded-full">12</span>
+                </div>
+                <div class="p-3 bg-slate-800/40 rounded-lg border border-slate-800">
+                  <p class="text-sm font-semibold text-slate-400 line-through">Setup Container GTM-55NJDGQQ</p>
+                  <span class="text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded mt-2 inline-block">Setup</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- AI View -->
+            <div id="view-ai" class="w-full hidden space-y-4">
+              <div class="flex gap-3">
+                <div class="w-8 h-8 rounded-full bg-indigo-600 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-robot text-xs text-white"></i>
+                </div>
+                <div class="bg-slate-900 border border-slate-800 p-4 rounded-xl max-w-xl text-sm text-slate-300">
+                  Hello! I'm Nova Copilot. I've automatically summarized today's workflow and configured custom dataLayer events for your marketing tracking.
+                </div>
+              </div>
+              <div class="flex gap-3 justify-end">
+                <div class="bg-indigo-600 text-white p-4 rounded-xl max-w-xl text-sm">
+                  Can you send a sample GTM conversion event to dataLayer?
+                </div>
+              </div>
+              <div class="text-center pt-2">
+                <button 
+                  onclick="trackEvent('ai_prompt_sent', { prompt: 'Trigger Sample Conversion' })" 
+                  class="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-indigo-300 rounded-lg border border-slate-700 transition-colors"
+                >
+                  ⚡ Trigger Test AI Conversion Event
+                </button>
+              </div>
+            </div>
+
+            <!-- Analytics View -->
+            <div id="view-analytics" class="w-full hidden text-center py-6">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                  <p class="text-xs text-slate-400">Total Interactions</p>
+                  <p class="text-2xl font-bold text-white mt-1">1,429</p>
+                </div>
+                <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                  <p class="text-xs text-slate-400">GTM Triggers Fired</p>
+                  <p class="text-2xl font-bold text-indigo-400 mt-1">100%</p>
+                </div>
+                <div class="bg-slate-900 p-4 rounded-xl border border-slate-800">
+                  <p class="text-xs text-slate-400">Avg Lead Velocity</p>
+                  <p class="text-2xl font-bold text-emerald-400 mt-1">3.2 Days</p>
+                </div>
+              </div>
+              <button 
+                onclick="trackEvent('download_report', { report_type: 'analytics_summary' })"
+                class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white rounded-lg transition-colors"
+              >
+                <i class="fa-solid fa-download mr-1.5"></i> Export GTM Analytics Log
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section id="features" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase font-extrabold tracking-widest text-indigo-400">Built for Modern Teams</h2>
+        <p class="text-3xl sm:text-4xl font-bold text-white mt-2">Everything you need to ship faster</p>
+        <p class="text-slate-400 mt-4 text-base">Eliminate friction between planning and execution with deeply integrated tools.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div 
+          onclick="trackEvent('feature_card_click', { feature_name: 'Smart Workflows' })"
+          class="p-8 bg-slate-900/60 border border-slate-800 rounded-2xl hover:border-indigo-500/50 hover:bg-slate-900 transition-all cursor-pointer group"
+        >
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Smart Workflows</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Automate repetitive task handoffs, status triggers, and notification pipelines without code.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div 
+          onclick="trackEvent('feature_card_click', { feature_name: 'Embedded GTM Analytics' })"
+          class="p-8 bg-slate-900/60 border border-slate-800 rounded-2xl hover:border-indigo-500/50 hover:bg-slate-900 transition-all cursor-pointer group"
+        >
+          <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Deep Tagging & GTM</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Built-in Google Tag Manager architecture supporting seamless conversion & event telemetry.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div 
+          onclick="trackEvent('feature_card_click', { feature_name: 'Realtime Sync' })"
+          class="p-8 bg-slate-900/60 border border-slate-800 rounded-2xl hover:border-indigo-500/50 hover:bg-slate-900 transition-all cursor-pointer group"
+        >
+          <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-400 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-arrows-rotate"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Realtime Collaboration</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">Multi-user live editing, sub-millisecond sync, and inline comment threads for effortless teamwork.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section id="pricing" class="py-20 bg-slate-900/40 border-y border-slate-800/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-xs uppercase font-extrabold tracking-widest text-indigo-400">Flexible Pricing</h2>
+          <p class="text-3xl sm:text-4xl font-bold text-white mt-2">Pick the plan that scales with you</p>
+          <p class="text-slate-400 mt-4 text-sm">All plans include our standard Google Tag Manager telemetry features.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <!-- Starter Plan -->
+          <div class="p-8 bg-slate-900 border border-slate-800 rounded-2xl flex flex-col justify-between">
+            <div>
+              <h3 class="text-lg font-bold text-white">Starter</h3>
+              <p class="text-xs text-slate-400 mt-1">Ideal for individuals and small projects.</p>
+              <div class="my-6">
+                <span class="text-4xl font-extrabold text-white">$0</span>
+                <span class="text-slate-400 text-sm">/ forever free</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Up to 5 team members</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> 1GB Storage</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Basic DataLayer Events</li>
+              </ul>
+            </div>
+            <button 
+              onclick="trackEvent('select_plan', { plan_name: 'Starter', price: 0, billing_cycle: 'monthly' })"
+              class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold rounded-xl transition-colors"
+            >
+              Get Started
+            </button>
+          </div>
+
+          <!-- Pro Plan (Featured) -->
+          <div class="p-8 bg-slate-900 border-2 border-indigo-500 rounded-2xl flex flex-col justify-between relative shadow-xl shadow-indigo-950/50">
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-indigo-600 text-white px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-wider">
+              Most Popular
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-white">Pro Team</h3>
+              <p class="text-xs text-slate-400 mt-1">For growing teams requiring fast execution.</p>
+              <div class="my-6">
+                <span class="text-4xl font-extrabold text-white">$29</span>
+                <span class="text-slate-400 text-sm">/ month per user</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Unlimited members</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> 100GB Cloud Storage</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Advanced GTM Event Customization</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> 24/7 Priority Support</li>
+              </ul>
+            </div>
+            <button 
+              onclick="trackEvent('select_plan', { plan_name: 'Pro Team', price: 29, billing_cycle: 'monthly' })"
+              class="w-full py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold rounded-xl shadow-lg shadow-indigo-600/30 transition-all"
+            >
+              Start Free Pro Trial
+            </button>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="p-8 bg-slate-900 border border-slate-800 rounded-2xl flex flex-col justify-between">
+            <div>
+              <h3 class="text-lg font-bold text-white">Enterprise</h3>
+              <p class="text-xs text-slate-400 mt-1">Dedicated infrastructure & custom security.</p>
+              <div class="my-6">
+                <span class="text-4xl font-extrabold text-white">Custom</span>
+              </div>
+              <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Dedicated Server Instance</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Custom GTM Server-side Container</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> SSO / SAML Authentication</li>
+              </ul>
+            </div>
+            <button 
+              onclick="trackEvent('select_plan', { plan_name: 'Enterprise', price: 'custom', billing_cycle: 'annual' })"
+              class="w-full py-3 bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold rounded-xl transition-colors"
+            >
+              Contact Sales
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA Form -->
+    <section class="py-20 max-w-4xl mx-auto px-4">
+      <div class="bg-gradient-to-r from-indigo-900/40 via-purple-900/40 to-slate-900 border border-indigo-500/30 rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Subscribe to Nova Updates</h2>
+        <p class="text-slate-400 text-sm mt-2 max-w-xl mx-auto">Stay ahead with productivity insights and product changelogs. Test user form submission tracking below.</p>
+        
+        <form onsubmit="handleNewsletterSubmit(event)" class="mt-8 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+          <input 
+            type="email" 
+            id="newsletter-email"
+            placeholder="enter.your@email.com" 
+            required 
+            class="px-4 py-3 bg-slate-950 border border-slate-700 rounded-xl text-slate-100 text-sm focus:outline-none focus:border-indigo-500 flex-1"
+          />
+          <button 
+            type="submit"
+            class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold rounded-xl shadow-lg transition-all shrink-0"
+          >
+            Subscribe
+          </button>
+        </form>
+        <p id="form-success-msg" class="text-emerald-400 text-xs mt-3 hidden">
+          <i class="fa-solid fa-circle-check mr-1"></i> Form submitted! Custom GTM event pushed to dataLayer.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-slate-950 py-10 text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 Nova Workspace Inc. Built with GTM integration snippet (GTM-55NJDGQQ).</p>
+      <div class="flex gap-6">
+        <a href="#" onclick="trackEvent('footer_link_click', { link: 'privacy' })" class="hover:text-slate-300">Privacy Policy</a>
+        <a href="#" onclick="trackEvent('footer_link_click', { link: 'terms' })" class="hover:text-slate-300">Terms of Service</a>
+        <a href="#" onclick="trackEvent('footer_link_click', { link: 'gtm_docs' })" class="hover:text-slate-300">GTM Documentation</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live DataLayer Event Console (Floating Inspector) -->
+  <aside id="gtm-info" class="fixed bottom-4 right-4 z-50 w-full max-w-sm sm:max-w-md bg-slate-900/95 backdrop-blur-md border border-slate-700 rounded-2xl shadow-2xl overflow-hidden transition-all duration-300">
+    <!-- Console Header -->
+    <div class="bg-slate-950 px-4 py-3 border-b border-slate-800 flex items-center justify-between cursor-pointer" onclick="toggleConsole()">
+      <div class="flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span class="text-xs font-bold text-slate-200 uppercase tracking-wider">DataLayer Event Visualizer</span>
+        <span class="text-[10px] bg-slate-800 text-indigo-300 px-1.5 py-0.5 rounded font-mono">GTM-55NJDGQQ</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="clearConsole(event)" class="text-[10px] text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-2 py-0.5 rounded">Clear</button>
+        <i id="console-toggle-icon" class="fa-solid fa-chevron-down text-slate-400 text-xs"></i>
+      </div>
+    </div>
+
+    <!-- Console Body -->
+    <div id="console-body" class="p-3 max-h-60 overflow-y-auto font-mono text-[11px] space-y-2 bg-slate-950/90">
+      <!-- Events get dynamically appended here -->
+    </div>
+  </aside>
+
+  <!-- JavaScript Controls -->
+  <script>
+    // Tab Switching Logic
+    function switchTab(tabName) {
+      // Hide all views
+      document.getElementById('view-kanban').classList.add('hidden');
+      document.getElementById('view-ai').classList.add('hidden');
+      document.getElementById('view-analytics').classList.add('hidden');
+
+      // Reset button styles
+      ['kanban', 'ai', 'analytics'].forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        if (btn) {
+          btn.className = "px-3 py-1.5 rounded-md text-slate-400 hover:text-white transition-all";
+        }
+      });
+
+      // Show target view & set active button
+      document.getElementById(`view-${tabName}`).classList.remove('hidden');
+      const activeBtn = document.getElementById(`tab-${tabName}`);
+      if (activeBtn) {
+        activeBtn.className = "px-3 py-1.5 rounded-md bg-indigo-600 text-white transition-all";
+      }
+
+      // Track tab switch event in GTM
+      trackEvent('tab_change', {
+        active_tab: tabName
+      });
+    }
+
+    // Handle Newsletter Form Submit
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const emailInput = document.getElementById('newsletter-email');
+      const userEmail = emailInput.value;
+
+      trackEvent('form_submission', {
+        form_id: 'newsletter_signup',
+        form_name: 'Footer Newsletter',
+        email_domain: userEmail.split('@')[1] || 'unknown'
+      });
+
+      document.getElementById('form-success-msg').classList.remove('hidden');
+      emailInput.value = '';
+      setTimeout(() => {
+        document.getElementById('form-success-msg').classList.add('hidden');
+      }, 4000);
+    }
+
+    // Console Visualizer logic
+    let isConsoleCollapsed = false;
+
+    function toggleConsole() {
+      const body = document.getElementById('console-body');
+      const icon = document.getElementById('console-toggle-icon');
+      isConsoleCollapsed = !isConsoleCollapsed;
+
+      if (isConsoleCollapsed) {
+        body.classList.add('hidden');
+        icon.className = 'fa-solid fa-chevron-up text-slate-400 text-xs';
+      } else {
+        body.classList.remove('hidden');
+        icon.className = 'fa-solid fa-chevron-down text-slate-400 text-xs';
+      }
+    }
+
+    function clearConsole(e) {
+      if (e) e.stopPropagation();
+      const body = document.getElementById('console-body');
+      body.innerHTML = '<div class="text-slate-500 italic text-[10px]">Console cleared. Interact with the page to generate new dataLayer events.</div>';
+    }
+
+    window.logToConsole = function(payload) {
+      const body = document.getElementById('console-body');
+      if (!body) return;
+
+      const eventEl = document.createElement('div');
+      eventEl.className = "p-2 rounded bg-slate-900 border border-slate-800 text-slate-300 animate-fade-in";
+      
+      const timeStr = new Date().toLocaleTimeString();
+      
+      eventEl.innerHTML = `
+        <div class="flex items-center justify-between text-indigo-400 font-bold mb-1">
+          <span>event: "${payload.event}"</span>
+          <span class="text-[9px] text-slate-500 font-normal">${timeStr}</span>
+        </div>
+        <pre class="text-[10px] text-emerald-400 whitespace-pre-wrap overflow-x-auto">${JSON.stringify(payload, null, 2)}</pre>
+      `;
+
+      body.prepend(eventEl);
+    };
+
+    // Log initial dataLayer events that were pushed before logToConsole loaded
+    window.addEventListener('load', () => {
+      if (window.dataLayer) {
+        window.dataLayer.forEach(entry => {
+          if (entry.event && entry.event !== 'gtm.js') {
+            window.logToConsole(entry);
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
